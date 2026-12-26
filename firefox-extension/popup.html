@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><title>SA</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <button id="grant" hidden>Header ekleyebilmek için site erişim izni ver</button>
+  <nav>
+    <button id="left" class="plain" aria-label="Sekmeleri sola kaydır">‹</button>
+    <div id="tabs"></div>
+    <button id="right" class="plain" aria-label="Sekmeleri sağa kaydır">›</button>
+    <button id="addGroup">+ Grup</button>
+  </nav>
+  <main>
+    <aside><input id="search" type="search" aria-label="Ara" placeholder="Ara"><div id="list"></div></aside>
+    <section id="detail"></section>
+  </main>
+  <p id="errors" role="alert"></p>
+  <footer>
+    <button id="add" class="primary">+ Header ekle</button>
+    <button id="gear">⚙ Grup ayarları</button>
+    <label class="power">Eklenti açık <input type="checkbox" role="switch" class="switch" id="enabled"></label>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>
